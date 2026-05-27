@@ -1,0 +1,12 @@
+.Rproj.user
+.Rhistory
+.RData
+.DS_Store
+Icon?
+.vscode/
+README.html
+docs/
+inst/doc
+/doc/
+/Meta/
+docs
